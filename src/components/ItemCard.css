@@ -1,0 +1,270 @@
+.item-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  border: 2px solid transparent;
+}
+
+.item-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.item-card.target-met {
+  border-color: #FFD700;
+  background: linear-gradient(135deg, #fffbf0 0%, white 100%);
+}
+
+.item-header {
+  padding: 20px;
+  border-bottom: 2px solid #f0f0f0;
+  background-color: #fafafa;
+}
+
+.item-title {
+  font-size: 1.15em;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.item-asin {
+  font-size: 0.85em;
+  color: #666;
+  margin-bottom: 8px;
+  font-family: monospace;
+}
+
+.item-url {
+  font-size: 0.85em;
+  color: #0066cc;
+  text-decoration: none;
+  word-break: break-all;
+  display: inline-block;
+  transition: color 0.2s;
+}
+
+.item-url:hover {
+  color: #0052a3;
+  text-decoration: underline;
+}
+
+.item-body {
+  padding: 20px;
+}
+
+.price-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.price-label {
+  font-size: 0.85em;
+  color: #666;
+  margin-bottom: 5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.current-price {
+  font-size: 1.8em;
+  font-weight: 700;
+  color: #FF9900;
+}
+
+.target-price {
+  font-size: 1.1em;
+  color: #666;
+  font-weight: 600;
+}
+
+.price-change {
+  padding: 12px;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 0.9em;
+  color: #666;
+  line-height: 1.4;
+}
+
+.price-change.positive {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.price-change.negative {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.target-alert {
+  padding: 12px;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  color: #155724;
+  border-radius: 4px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.price-history {
+  margin-bottom: 15px;
+  background-color: #f9f9f9;
+  padding: 12px;
+  border-radius: 4px;
+}
+
+.history-label {
+  font-size: 0.85em;
+  color: #666;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9em;
+}
+
+.history-item span:first-child {
+  font-weight: 600;
+  color: #FF9900;
+}
+
+.history-date {
+  color: #999;
+  font-size: 0.85em;
+}
+
+.update-form {
+  margin-bottom: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.update-form input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.95em;
+  margin-bottom: 10px;
+  transition: border-color 0.3s;
+}
+
+.update-form input:focus {
+  outline: none;
+  border-color: #FF9900;
+}
+
+.update-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.update-actions button {
+  flex: 1;
+  padding: 10px;
+  font-size: 0.9em;
+}
+
+.btn-cancel {
+  background-color: #6c757d;
+}
+
+.btn-cancel:hover {
+  background-color: #5a6268;
+}
+
+.item-footer {
+  display: flex;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.btn-update-price,
+.btn-fetch-price,
+.btn-update,
+.btn-delete {
+  flex: 1;
+  padding: 10px;
+  font-size: 0.9em;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-fetch-price {
+  background-color: #0066cc;
+  color: white;
+}
+
+.btn-fetch-price:hover:not(:disabled) {
+  background-color: #0052a3;
+}
+
+.btn-fetch-price:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.btn-update-price,
+.btn-update {
+  background-color: #FF9900;
+  color: white;
+}
+
+.btn-update-price:hover,
+.btn-update:hover {
+  background-color: #e68900;
+}
+
+.btn-delete {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #c82333;
+}
+
+@media (max-width: 768px) {
+  .item-card {
+    margin-bottom: 15px;
+  }
+
+  .price-info {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .item-footer {
+    flex-direction: column;
+  }
+
+  .item-footer button,
+  .update-actions button {
+    width: 100%;
+  }
+}

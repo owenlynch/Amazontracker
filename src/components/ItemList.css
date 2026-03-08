@@ -1,0 +1,38 @@
+.items-section {
+  margin-top: 20px;
+}
+
+.items-section h2 {
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 1.5em;
+  font-weight: 600;
+}
+
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.empty-state {
+  background: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 8px;
+  color: #999;
+}
+
+.empty-state p {
+  font-size: 1.1em;
+}
+
+@media (max-width: 768px) {
+  .items-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .items-section h2 {
+    font-size: 1.2em;
+  }
+}
